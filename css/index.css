@@ -1,0 +1,654 @@
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    width: 100%;
+    position: fixed;
+    background-color: #333;
+    z-index: 3;
+    padding: 7px 0px;
+}
+
+nav .container {
+    margin: auto;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+    width: 60px;
+    height: 60px;
+}
+
+nav .navbutton {
+    content: "";
+    width: 50px;
+    height: 40px;
+    border: 2px solid var(--maincolor);
+    background-color: transparent;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    display: none;
+}
+
+nav .navbutton span {
+    margin: 2px 0;
+    display: block;
+    width: 75%;
+    height: 2px;
+    background-color: var(--maincolor);
+}
+
+nav ul {
+    list-style: none;
+    display: inline-flex;
+}
+
+nav ul li:not(:nth-of-type(6)) {
+    margin-right: 19px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    letter-spacing: 1.5px;
+    font-size: 15px;
+}
+
+nav ul li:nth-of-type(1) a {
+    color: var(--maincolor);
+}
+
+nav ul li a::after {
+    content: "";
+    display: block;
+    width: 0%;
+    height: 1px;
+    position: absolute;
+    background-color: var(--maincolor);
+    bottom: -5px;
+    left: 50%;
+    transition-duration: .5s;
+}
+
+nav ul li a:hover::after,
+nav ul li:nth-of-type(1) a::after {
+    width: 100%;
+    left: 0%;
+    color: var(--maincolor);
+}
+
+nav ul li a:hover {
+    color: var(--maincolor);
+}
+
+#Home {
+    background-image: url(../img/slider-01-cd8154e4.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    object-fit: cover;
+    align-items: center;
+    position: relative;
+}
+
+#Home .layer {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: #050505b3;
+    display: block;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+#Home .content {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+
+#Home .content h1 {
+    font-size: 80px;
+    color: var(--maincolor);
+    padding: 10px 0px;
+}
+
+#Home .content h2 {
+    font-size: 30px;
+    font-weight: 300;
+}
+
+#Home .content p {
+    font-size: 20px;
+}
+
+#Home .content p::after {
+    content: "|";
+    font-size: 20px;
+    animation: Designer 2s steps(9) alternate;
+    animation-iteration-count: infinite;
+}
+
+#Home .shape {
+    left: 50%;
+    bottom: 6%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    width: 30px;
+    height: 60px;
+    border-radius: 20px;
+    border: 2px solid var(--maincolor);
+    overflow: hidden;
+
+}
+
+#Home .shape::after {
+    content: "";
+    left: 30%;
+    top: -30%;
+    position: absolute;
+    background-color: var(--maincolor);
+    border-radius: 50px;
+    animation: circle 1.5s linear;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+    width: 10px;
+    height: 10px;
+}
+
+#About .container {
+    display: flex;
+    width: 80%;
+    margin: auto;
+}
+
+#About .container .part {
+    flex-basis: 50%;
+}
+
+#About .container .part:nth-of-type(1) .frame {
+    width: 350px;
+    border: 5px solid var(--maincolor);
+    border-radius: 10px;
+    margin: auto;
+}
+
+#About .container .part:nth-of-type(1) .frame .image {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    transform: translate(20px, 20px);
+
+}
+
+#About .container .part:nth-of-type(1) .frame .image img {
+    height: 100%;
+    display: block;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition-duration: 1s;
+}
+
+#About .container .part:nth-of-type(1) .frame .image:hover .layout {
+    top: 0;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li:not(:last-child) {
+    margin-right: 10px;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul {
+    display: flex;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li i {
+    width: 32px;
+    height: 32px;
+    background-color: white;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#About .container .part:nth-of-type(1) .frame .image ul li {
+    transform: translateY(-30px);
+    opacity: 0;
+    transition-delay: 1s;
+    transition-duration: 1s;
+}
+
+#About .container .part:nth-of-type(1) .frame .image ul li:nth-of-type(2) {
+    transition-delay: 1.2s;
+}
+
+#About .container .part:nth-of-type(1) .frame .image ul li:nth-of-type(3) {
+    transition-delay: 1.4s;
+}
+
+#About .container .part:nth-of-type(1) .frame .image ul li:nth-of-type(4) {
+    transition-delay: 1.6s;
+}
+
+
+#About .container .part:nth-of-type(1) .frame .image:hover ul li {
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li a {
+    text-decoration: none;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li i:hover {
+    cursor: pointer;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li:nth-of-type(1) i {
+    color: #1877f2
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li:nth-of-type(2) i {
+
+    color: #e4405f;
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li:nth-of-type(3) i {
+    color: #1ad1f2;
+
+}
+
+#About .container .part:nth-of-type(1) .frame .layout ul li:nth-of-type(4) i {
+    color: #131418;
+}
+
+#About .part:nth-of-type(2)>* {
+    margin-bottom: 20px;
+}
+
+#About .part:nth-of-type(2) h2 {
+    font-size: 30PX;
+    border-left: 5PX Solid var(--maincolor);
+    padding-left: 15px;
+    font-weight: 600;
+}
+
+hr {
+    border-style: dashed;
+}
+
+#About .part:nth-of-type(2) p {
+    line-height: 25px;
+    color: #c1c1c1;
+}
+
+#About .part:nth-of-type(2) .information {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#About .part:nth-of-type(2) .information .col {
+    flex-basis: 50%;
+    margin-bottom: 10px;
+}
+
+#About .part:nth-of-type(2) .information .col>* {
+    display: inline-block;
+}
+
+#About .part:nth-of-type(2) .information .col h5 {
+    font-size: 17px;
+}
+
+#About .part:nth-of-type(2) .information .col p {
+    color: #c1c1c1;
+}
+
+#About .part:nth-of-type(2) .buttons button {
+    padding: 15px 30px;
+    background-color: transparent;
+    color: var(--maincolor);
+    border-radius: 10px;
+    border: 1px solid var(--maincolor);
+    margin-top: 10px;
+    transition-duration: .6s;
+}
+
+#About .part:nth-of-type(2) .buttons button i {
+    padding-left: 10px;
+}
+
+#About .part:nth-of-type(2) .buttons button:first-child {
+    margin-right: 10px;
+}
+
+#About .part:nth-of-type(2) .buttons button:hover {
+    background-color: var(--maincolor);
+    color: white;
+    cursor: pointer;
+}
+
+#Services .container {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+#Services .box {
+    border: 1px solid rgb(255, 48, 91);
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px 10px;
+    padding: 10px 15px;
+    transition-duration: .3s;
+}
+
+#Services .box>* {
+    margin: 7px 0px;
+}
+
+#Services .box i {
+    color: var(--maincolor);
+    font-size: 30px;
+    padding-top: 10px;
+}
+
+#Services .box h5 {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+#Services .box p {
+    color: #c1c1c1;
+}
+
+#Services .box:hover {
+    transform: translateY(-20px);
+    box-shadow: rgba(255, 48, 91, 0.4) 0px 5px, rgba(255, 48, 91, 0.3) 0px 10px, rgba(255, 48, 91, 0.2) 0px 15px, rgba(255, 48, 91, 0.1) 0px 20px, rgba(255, 48, 91, 0.05) 0px 25px;
+    ;
+}
+
+#Portfolio .title h2 {
+    font-size: 40px;
+}
+
+#Portfolio .container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#Portfolio .container .box {
+    width: calc(100%/3)
+}
+
+#Portfolio .container .img {
+    height: 260px;
+    border-radius: 10px;
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+#Portfolio .container .img img {
+    width: 100%;
+    height: 100%;
+}
+
+#Portfolio .container .box .layout2 {
+    content: "";
+    display: block;
+    width: 0%;
+    height: 0%;
+    background-color: #ff305b80;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 100%;
+    transition-duration: 1s;
+}
+
+#Portfolio .container .box:hover .layout2 {
+    border-radius: 0px;
+    width: 100%;
+    height: 100%;
+}
+
+#Portfolio .container .box h3 {
+    width: 100%;
+    background-color: var(--maincolor);
+    text-align: center;
+    padding: 9px 0px;
+    position: absolute;
+    top: 10%;
+    left: 100%;
+    opacity: 0;
+}
+
+#Portfolio .container .box:hover h3 {
+    left: 0%;
+    opacity: 1;
+    transition-delay: 1s;
+    transition-duration: 1s;
+}
+
+#Portfolio .container .box button {
+    width: 35%;
+    height: 16%;
+    border: none;
+    border-radius: 10px;
+    color: var(--maincolor);
+    position: absolute;
+    left: 33%;
+    bottom: -30%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+#Portfolio .container .box:hover button {
+    bottom: 10%;
+    opacity: 1;
+    transition-duration: 1s;
+    transition-delay: 1s;
+}
+
+#Blog .container {
+    display: flex;
+    width: 80%;
+    margin: auto;
+}
+
+#Blog .container .item {
+    width: calc(100%/3);
+    margin: auto;
+}
+
+#Blog .container .card>* {
+    margin: 0px
+}
+
+#Blog .container .card {
+    width: 300px;
+    border: 2px solid var(--maincolor);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0px 50px;
+}
+
+#Blog .container .card .head {
+    height: 200px;
+}
+
+#Blog .container .card img,
+#Blog .container .card iframe {
+    width: 100%;
+    height: 100%;
+}
+
+#Blog .container .card .body {
+    padding: 20px;
+}
+
+#Blog .container .card h3,
+#Blog .container .card p,
+#Blog .container .card button {
+    margin-top: 13px;
+}
+
+#Blog .container .card h5 {
+    font-size: 13px;
+}
+
+#Blog .container .card h3 {
+    font-size: 18px;
+}
+
+#Blog .container .card p {
+    color: #c1c1c1;
+    line-height: 27px;
+    font-size: 16px;
+}
+
+#Blog .container .card button {
+    background-color: transparent;
+    color: var(--maincolor);
+    border: 1px solid var(--maincolor);
+    border-radius: 10px;
+    transition-duration: .5s;
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+#Blog .container .card i {
+    color: var(--maincolor);
+    transition-duration: .5s;
+}
+
+#Blog .container .card button:hover {
+    background-color: var(--maincolor);
+    color: white;
+}
+
+#Blog .container .card button:hover i {
+    color: white;
+    margin-left: 5px;
+}
+
+#Contact .container {
+    width: 80%;
+    margin: auto;
+}
+
+#Contact form {
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    margin: auto;
+}
+
+#Contact .inputs {
+    width: 100%;
+}
+
+#Contact .input {
+    width: 100%;
+    display: flex;
+}
+
+#Contact .input input {
+    width: 50%;
+}
+
+#Contact #name {
+    margin: 0px 10px 0px 0px;
+}
+
+#Contact #email {
+    margin: 0px 0px 0px 10px;
+}
+
+#Contact form input,
+#Contact textarea {
+    width: 100%;
+    height: 40px;
+    margin: 10px 0px;
+    background-color: transparent;
+    border: 1px solid var(--maincolor);
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+}
+
+#Contact form input::placeholder,
+#Contact textarea::placeholder {
+    color: white;
+}
+
+#Contact form input:focus,
+#Contact textarea:focus {
+    outline: none;
+    border: 2px solid var(--maincolor);
+}
+
+#Contact form textarea {
+    resize: none;
+    height: 170px;
+}
+
+#Contact form button {
+    border: 2px solid var(--maincolor);
+    background-color: transparent;
+    border-radius: 10px;
+    color: var(--maincolor);
+    width: 17%;
+    height: 40px;
+    transition-duration: 0.5s;
+}
+
+#Contact form button:hover {
+    background-color: var(--maincolor);
+    color: white;
+}
+
+footer {
+    background-color: #333;
+    padding: 10px 0px;
+}
+
+footer p {
+    font-size: 15px;
+    color: white;
+    text-align: center;
+}

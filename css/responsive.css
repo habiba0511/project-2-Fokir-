@@ -1,0 +1,485 @@
+@media (max-width: 1300px) {
+
+    .title {
+        font-size: 27px;
+    }
+
+    .title .lines span {
+        width: 15%;
+    }
+
+    .title .lines span:nth-of-type(2) {
+        width: 25%;
+    }
+
+    section {
+        padding: 30px 0px;
+    }
+
+    nav {
+        height: 12%;
+    }
+
+    nav .container {
+        width: 90%;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav .navbutton {
+        display: flex;
+    }
+
+    #Home .content h1 {
+        font-size: 45px;
+    }
+
+    #Home .content h2 {
+        font-size: 25px;
+        font-weight: 300;
+    }
+
+    #Home .content p,
+    #Home .content p::after {
+        font-size: 16px;
+    }
+
+    #About .container {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    #About .container .part {
+        flex-basis: 100%;
+    }
+
+    #About .container .part:nth-of-type(1) {
+        margin-bottom: 50px;
+    }
+
+    #About .container .part:nth-of-type(1) .frame {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    #About .container .part:nth-of-type(1) .frame .image img {
+        width: 100%;
+    }
+
+    #About .part:nth-of-type(2) .information {
+        flex-direction: column;
+    }
+
+    #About .part:nth-of-type(2) .information .col {
+        flex-basis: 100%;
+    }
+
+    #About .part:nth-of-type(2) .information .col .buttons button {
+        padding: 10px 20px;
+    }
+
+    #Services .container {
+        flex-direction: column;
+    }
+
+    #Services .box {
+        max-width: 280px;
+        margin: 20px 10px;
+    }
+
+    #Portfolio .title h2 {
+        font-size: 35px;
+    }
+
+    #Portfolio .container {
+        flex-direction: column;
+    }
+
+    #Portfolio .container .box {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    #Blog .container {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    #Blog .container .item {
+        width: 100%;
+        margin: auto;
+    }
+
+    #Blog .container .card {
+        width: 100%;
+        max-width: 300px;
+        margin: 10px auto;
+    }
+
+    #Contact .title {
+        font-size: 25px;
+    }
+
+    #Contact form {
+        width: 100%;
+    }
+
+    #Contact form input,
+    #Contact textarea {
+        width: 100%;
+    }
+
+    #Contact .input {
+        width: 100%;
+        display: initial;
+    }
+
+    #Contact .input input {
+        width: 100%;
+    }
+
+    #Contact #name,
+    #Contact #email {
+        margin: 0px;
+    }
+
+    #Contact #name {
+        margin-bottom: 10px;
+    }
+
+    #Contact form button {
+        width: 100%;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+
+    #Home .content h1 {
+        font-size: 60px;
+        font-weight: 600;
+    }
+
+    #Home .content h2 {
+        font-size: 30px;
+        font-weight: 500;
+    }
+
+    #Home .content p {
+        font-size: 19px;
+    }
+
+    #About .part:nth-of-type(2) .information {
+        flex-direction: row;
+    }
+
+    #About .part:nth-of-type(2) .information .col {
+        flex-basis: 50%;
+    }
+
+    #Portfolio .title h2 {
+        font-size: 35px;
+    }
+
+    #Blog .container {
+        flex-direction: column;
+    }
+
+    #Blog .container .card {
+        width: 300px;
+        height: 500px;
+    }
+
+    #Contact .title {
+        font-size: 25px;
+    }
+
+    #Contact form {
+        width: 80%;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+
+    nav img {
+        width: 70px;
+        height: 70px;
+    }
+
+    #Home .content h1 {
+        font-size: 70px;
+    }
+
+    #Home .content h2 {
+        font-size: 35px;
+    }
+
+    #Home .content p {
+        font-size: 20px;
+    }
+
+    #Services .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    #Services .box {
+        width: 47%;
+        margin: 10px 5px;
+    }
+
+    #Portfolio .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    #Portfolio .container .box {
+        width: 50%;
+        max-width: 320px;
+    }
+
+    #Blog .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 90%;
+        margin: auto;
+    }
+
+    #Blog .container .item {
+        width: 48%;
+        margin: 10px 5px;
+    }
+
+    #Blog .container .card {
+        width: 100%;
+        max-width: 280px;
+        margin: auto;
+    }
+
+    #Contact form {
+        flex-direction: row;
+        width: 50%;
+    }
+
+    footer p {
+        font-size: 15px;
+    }
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+
+
+    .title .lines span {
+        width: 12%;
+    }
+
+    .title .lines span:nth-of-type(2) {
+        width: 20%;
+    }
+
+    nav {
+        padding: 5px 0px;
+    }
+
+    nav img {
+        width: 75px;
+        height: 75px;
+    }
+
+    #Home .content h1 {
+        font-size: 75px;
+    }
+
+    #Home .content h2 {
+        font-size: 36px;
+    }
+
+    #Home .content p {
+        font-size: 20px;
+    }
+
+    #About .container {
+        flex-direction: row;
+    }
+
+    #About .container .part {
+        flex-basis: 50%;
+    }
+
+    #About .container .part:nth-of-type(1) {
+        margin-bottom: 0px;
+    }
+
+    #About .part:nth-of-type(2) p {
+        font-size: 15px;
+    }
+
+    #About .part:nth-of-type(2) .information .col h5 {
+        font-size: 15px;
+    }
+
+    #About .part:nth-of-type(2) .information .col p {
+        font-size: 10px;
+    }
+
+    #Services .box {
+        margin: 15px;
+    }
+
+    #Portfolio .title h2 {
+        font-size: 40px;
+    }
+
+    #Portfolio .container .box {
+        margin: 10px;
+    }
+
+    #Contact form {
+        flex-direction: row;
+    }
+
+    #Contact form {
+        width: 80%;
+    }
+
+    #Contact .input,
+    #Contact form .inputs,
+    #Contact textarea {
+        width: 100%;
+    }
+
+    #Contact form input,
+    #Contact textarea {
+        width: 100%;
+    }
+
+    #Contact .inputs {
+        width: 100%;
+    }
+
+    #Contact .input {
+        display: flex;
+    }
+
+    #Contact .input input {
+        width: 50%;
+    }
+
+    #Contact #name {
+        margin: 0px 10px 0px 0px;
+    }
+
+    #Contact #email {
+        margin: 0px 0px 0px 10px;
+    }
+
+    #Contact form button {
+        width: 100%;
+    }
+
+    footer p {
+        font-size: 16px;
+    }
+
+}
+
+@media (min-width: 993px) and (max-width: 1300px) {
+
+    .title .lines span {
+        width: 10%;
+    }
+
+    .title .lines span:nth-of-type(2) {
+        width: 16%;
+    }
+
+    nav .navbutton {
+        display: none;
+    }
+
+    nav ul {
+        display: flex;
+    }
+
+    #Home .content h1 {
+        font-size: 80px;
+    }
+
+    #About .part:nth-of-type(2) p {
+        font-size: 15px;
+    }
+
+    #About .part:nth-of-type(2) .information .col p {
+        font-size: 14px;
+    }
+
+    #Services .container {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        width: 90%;
+    }
+
+    #Portfolio .container .box {
+        width: calc(100%/3);
+        margin: 10px 0px
+    }
+
+    #Blog .container {
+        flex-wrap: nowrap;
+    }
+
+    #Blog .container .card {
+        width: 260px;
+    }
+
+    #Contact form {
+        width: 70%;
+    }
+
+    footer p {
+        font-size: 18px;
+    }
+
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+
+    #About .container .part:nth-of-type(1) .frame .image img {
+        width: 350px;
+        height: 400px;
+    }
+
+    #About .part:nth-of-type(2) p {
+        font-size: 17px;
+    }
+
+    #About .part:nth-of-type(2) .information .col p {
+        font-size: 15px;
+    }
+
+    #About .part:nth-of-type(2) .buttons button {
+        padding: 10px 15px;
+    }
+
+    #Portfolio .container img {
+        width: 320px;
+        height: 220px;
+    }
+
+    #Blog .container .card {
+        width: 300px;
+    }
+
+}
